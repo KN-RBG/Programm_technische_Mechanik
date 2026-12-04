@@ -1,5 +1,8 @@
 # Versionshistorie
 
+## 2.1.8
+Freischnitt einer Flächenlast auch ohne Lager möglich. Gesamtsystemfreischnitt bei vorhandener Flächenlast ohne Lager freigegeben; ausgewählte Flächenlast kann als flächiges Bauteil im Teilkörperfreischnitt verwendet werden. Bei fehlenden Lagern und bislang unveränderter Flächenlast wird Ersatz + gestrichelte Flächenlast vorausgewählt. Ersatz als Einzelkraft oder Streckenlast, Originalzeichnung bleibt erhalten. Keine unbekannten Lagerreaktionen ohne modellierte Lager; keine automatische Trägerzuordnung.
+
 ## 2.1.7
 Flächenlasten besitzen dynamische Fangpunkte an Ecken, Kantenmitten und Mittelpunkt. Direkte Bemaßung zwischen zwei Fangpunkten derselben Fläche verwendet tatsächliche Rechteckkoordinaten, nicht die verkürzte Schrägprojektion. Horizontale/vertikale Maße bleiben Projektionsmaße. Bestehende freie Maße müssen neu verankert werden.
 
