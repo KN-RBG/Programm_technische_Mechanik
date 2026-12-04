@@ -98,3 +98,6 @@ Kräftezerlegung: globale und lokale Komponenten erhalten konsequent die Indizes
 
 ## Verschieben entlang der Wirkungslinie (2.1.6)
 Umschalt-Taste vor dem Ziehen eines Kraftpfeils gedrückt halten. Der angeklickte Kraftpfeil wird einzeln entlang seiner Wirkungslinie verschoben, auch innerhalb einer Gruppe und an einem überlagerten Knoten. Betrag, Richtung und Gruppenzugehörigkeit bleiben erhalten, die bisherige Befestigung wird beim tatsächlichen Verschieben gelöst. Eine gekoppelte Wirkungslinie bleibt an ihrer bisherigen Position. Beschriftungen sind weiterhin separat verschiebbar. Objektsperre bleibt wirksam.
+
+## Flächenbemaßung (2.1.7)
+Flächenlasten besitzen dynamische Fangpunkte an Ecken, Kantenmitten und Mittelpunkt. Direkte Bemaßung zwischen zwei Fangpunkten derselben Fläche verwendet tatsächliche Rechteckkoordinaten, nicht die verkürzte Schrägprojektion. Horizontale/vertikale Maße bleiben Projektionsmaße. Bestehende freie Maße müssen neu verankert werden.
