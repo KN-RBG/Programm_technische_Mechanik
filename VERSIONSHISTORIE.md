@@ -1,5 +1,8 @@
 # Versionshistorie
 
+## 2.1.14
+Optionaler maßstabsgetreuer Export für SVG, PNG, PDF und PSTricks: Rasterkästchen auf Papier in mm, Standard 5 mm. 20 Zeichnungseinheiten entsprechen der angegebenen Rastergröße. SVG speichert physische cm-Abmessungen; PNG verwendet DPI/pHYs-Metadaten und pixelgenaue Skalierung mit minimaler Randauffüllung; PDF und PSTricks verwenden den exakten Papiermaßstab. PDF mit fester Papiergröße lehnt zu große Zeichnungen ab statt sie zu verkleinern. Die angezeigte Bildgröße in Word beibehalten bzw. manuell einstellen, Seitenverhältnis sperren; Druck 100 %, keine Seitenanpassung. Rasteranzeige unabhängig vom Maßstabsmodus. Andere Exportmodi unverändert.
+
 ## 2.1.13
 SVG- und PNG-Export übernehmen die im Editor ermittelten Grundlinienpositionen der einzelnen Zeichen einschließlich Indizes, Schriftfamilie, Größe und Schriftstil. Dadurch werden Textanker und Indexversatz nicht vom Zielprogramm neu berechnet. Text bleibt als einzelne SVG-Zeichen editierbar; abweichende installierte Schriftarten können weiterhin die Glyphenform beeinflussen. PDF- und PSTricks-Export bleiben unverändert.
 
