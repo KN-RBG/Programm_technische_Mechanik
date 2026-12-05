@@ -1,5 +1,8 @@
 # Versionshistorie
 
+## 2.1.11
+Streckenlasten besitzen eigene dynamische Endpunkt-Fangpunkte für Bemaßungen. Länge gebundener Streckenlasten in Eigenschaften editierbar, Anfangspunkt bleibt fest; bei Balkenbezug muss der neue Endpunkt auf derselben Balkenkante liegen, ansonsten wird die Eingabe abgelehnt. Frei endende Lasten können entlang ihrer bisherigen Richtung verlängert werden. Flächenlasten behalten editierbare Länge und Breite. Alte ungenau gebundene Maße neu verankern.
+
 ## 2.1.10
 Beim Freischnitt wird die als Konstruktionshilfe erhaltene Flächenlast ausschließlich als grauer gestrichelter Flächenumriss mit Bezeichnung dargestellt, ohne Lastpfeile und Pfeilspitzen. Nur die aktive Ersatzlast bzw. Resultierende besitzt Kraftpfeile. Normale Flächenlasten bleiben unverändert.
 
