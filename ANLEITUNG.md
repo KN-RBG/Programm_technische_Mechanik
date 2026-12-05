@@ -104,3 +104,6 @@ Flächenlasten besitzen dynamische Fangpunkte an Ecken, Kantenmitten und Mittelp
 
 ## Freischnitt von Flächenlasten ohne Lager (2.1.8)
 Freischnitt einer Flächenlast auch ohne Lager möglich. Gesamtsystemfreischnitt bei vorhandener Flächenlast ohne Lager freigegeben; ausgewählte Flächenlast kann als flächiges Bauteil im Teilkörperfreischnitt verwendet werden. Bei fehlenden Lagern und bislang unveränderter Flächenlast wird Ersatz + gestrichelte Flächenlast vorausgewählt. Ersatz als Einzelkraft oder Streckenlast, Originalzeichnung bleibt erhalten. Keine unbekannten Lagerreaktionen ohne modellierte Lager; keine automatische Trägerzuordnung.
+
+## Formelzeichen (2.1.9)
+Formelzeichen von Einzelkräften, Lagerreaktionen, Momenten, Streckenlasten und Flächenlasten einschließlich ihrer Indizes kursiv; Zahlenwerte und Einheiten aufrecht. Gilt auch für Resultierende und Kraftkomponenten. SVG/PNG behalten die Schriftattribute; PDF verwendet die berechnete Schriftform, PSTricks übernimmt auch kursive Indizes.
