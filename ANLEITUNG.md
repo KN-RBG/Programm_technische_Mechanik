@@ -116,3 +116,6 @@ Streckenlasten besitzen eigene dynamische Endpunkt-Fangpunkte für Bemaßungen. 
 
 ## Exakte Kraftpfeillänge (2.1.12)
 Kraftpfeile: sichtbare Gesamtlänge exakt entsprechend Kraftmaßstab. Pfeilspitze ohne zusätzliche Kontur; Schaft mit geradem Linienabschluss bis zur Basis der Spitze. Dadurch kein Überstand über den Angriffspunkt. Reaktionspfeile behalten ihre grafisch vorgegebene Länge.
+
+## Exportpositionen (2.1.13)
+SVG- und PNG-Export übernehmen die im Editor ermittelten Grundlinienpositionen der einzelnen Zeichen einschließlich Indizes, Schriftfamilie, Größe und Schriftstil. Dadurch werden Textanker und Indexversatz nicht vom Zielprogramm neu berechnet. Text bleibt als einzelne SVG-Zeichen editierbar; abweichende installierte Schriftarten können weiterhin die Glyphenform beeinflussen. PDF- und PSTricks-Export bleiben unverändert.
