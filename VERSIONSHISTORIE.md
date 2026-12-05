@@ -1,5 +1,8 @@
 # Versionshistorie
 
+## 2.1.10
+Beim Freischnitt wird die als Konstruktionshilfe erhaltene Flächenlast ausschließlich als grauer gestrichelter Flächenumriss mit Bezeichnung dargestellt, ohne Lastpfeile und Pfeilspitzen. Nur die aktive Ersatzlast bzw. Resultierende besitzt Kraftpfeile. Normale Flächenlasten bleiben unverändert.
+
 ## 2.1.9
 Formelzeichen von Einzelkräften, Lagerreaktionen, Momenten, Streckenlasten und Flächenlasten einschließlich ihrer Indizes kursiv; Zahlenwerte und Einheiten aufrecht. Gilt auch für Resultierende und Kraftkomponenten. SVG/PNG behalten die Schriftattribute; PDF verwendet die berechnete Schriftform, PSTricks übernimmt auch kursive Indizes.
 
