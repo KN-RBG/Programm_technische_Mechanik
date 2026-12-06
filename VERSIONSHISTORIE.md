@@ -1,5 +1,8 @@
 # Versionshistorie
 
+## 2.1.16
+Eigenschaften > Darstellung: Objektfarbe für alle Zeichnungselemente, auch Mehrfachauswahl. Konturen, Pfeile und Beschriftungen übernehmen die gewählte Farbe; Winkelhilfen werden ebenfalls eingefärbt. Balken, Flächenlasten und Umlenkrollen besitzen zusätzliche Flächenfüllung; geometrische Formen behalten ihre vorhandenen Füllungsoptionen. Standardfarbe wiederherstellen setzt Objektfarbe und zusätzliche Flächenfüllung zurück. Farben werden gespeichert und über SVG-Attribute exportiert. Farbe verändert keine physikalischen Eigenschaften.
+
 ## 2.1.15
 Automatische Zahlenbeschriftungen von Kräften, Momenten, Strecken- und Flächenlasten sowie Winkeln verwenden das Dezimalkomma. Bemaßungen und Achsenzahlen waren bereits deutsch formatiert. Berechnungen, numerische Eingabefelder und Dateiformate bleiben unverändert. Export übernimmt die Beschriftungen; frei eingegebene Texte werden nicht verändert.
 
