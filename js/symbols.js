@@ -1,6 +1,6 @@
 "use strict";
 const NS="http://www.w3.org/2000/svg";
-const types={beam:"Balken",joint:"Gelenk",node:"Knotenpunkt",bar:"Fachwerkstab",rope:"Seil",pulley:"Umlenkrolle",axes:"Koordinatensystem",actionLine:"Wirkungslinie",fixed:"Festlager",roller:"Loslager",clamp:"Einspannung",force:"Einzelkraft",moment:"Moment",load:"Streckenlast",areaLoad:"Flächenlast",dimension:"Bemaßung",text:"Text",geoLine:"Linie",geoRect:"Rechteck",geoCircle:"Kreis",geoEllipse:"Ellipse",geoPolygon:"Polygon",geoFree:"Freies Polygon"};
+const types={beam:"Balken",joint:"Gelenk",node:"Knotenpunkt",bar:"Fachwerkstab",rope:"Seil",pulley:"Umlenkrolle",axes:"Koordinatensystem",actionLine:"Wirkungslinie",fixed:"Festlager",roller:"Loslager",clamp:"Einspannung",force:"Einzelkraft",moment:"Moment",load:"Linienlast",areaLoad:"Flächenlast",dimension:"Bemaßung",text:"Text",geoLine:"Linie",geoRect:"Rechteck",geoCircle:"Kreis",geoEllipse:"Ellipse",geoPolygon:"Polygon",geoFree:"Freies Polygon"};
 function svgNode(tag,attrs={},parent){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(parent)parent.append(n);return n}
 function areaLoadGeometry(e){const sign=e.mirrorLocal?-1:1,dx=e.height*.6,dy=-e.height*.45*sign;return {dx,dy,point:(u,v)=>({x:u*e.length+v*dx,y:v*dy})}}
 function areaLoadValues(e){return [e.pValue,e.pLinear?(e.pEnd??e.pValue):e.pValue]}
